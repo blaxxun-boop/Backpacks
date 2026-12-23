@@ -163,6 +163,7 @@
     </ItemGroup>
     <ItemGroup Condition="'$(Configuration)|$(Platform)' != 'API|AnyCPU'">
         <EmbeddedResource Include="translations\English.yml"/>
+        <EmbeddedResource Include="translations\Ukrainian.yml"/>
         <EmbeddedResource Include="assets\bp_explorer"/>
         <Content Include="Libs\ItemManager.dll">
             <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
